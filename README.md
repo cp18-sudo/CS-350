@@ -48,7 +48,3 @@ State machines are the big one. Once you start modeling problems as states and t
 ### How did you make this project maintainable, readable, and adaptable?
 
 I kept each file broken up into small functions instead of one giant loop, named things clearly so you could read the code top to bottom and follow what's going on, and pulled timing values and pin numbers out as named constants at the top of each script. That way if I wanted to change a pin or speed something up I didn't have to dig through the logic to find it. I also added comments explaining why I did things a certain way, not just what the code does, so someone coming into the project later could pick up where I left off without having to reverse engineer the decisions.
-
-## AI Usage
-
-I used OpenAI Codex to help prepare the GitHub repository structure and text submission link. The project artifacts and reflection describe my own course work.
